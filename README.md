@@ -58,3 +58,10 @@ nullPlN_end))))) (VPwithObj (NominalToNP (NToNominal (NounDecompos zher_R_ZE
 sg_end nullPoss_end ge_end nullSgN_end))) (VerbDecompos tus_stem1 zero_suf
 ti_suf nullPlV_end))
 ```
+## Citation
+
+If you use this repository or its source code in your research, please cite the following publication:
+
+Yelibayeva, G., Strecker, M., Syzdykova, G., Razakhova, B., & Sharipbay, A. (2026). Constituency Syntax Parsing of the Kazakh Language. In Advances in Natural Language Processing and Information Retrieval. Lecture Notes in Networks and Systems, vol. 1904, pp. 61–75. Springer, Cham.
+
+DOI: [10.1007/978-3-032-20897-2_5](https://doi.org/10.1007/978-3-032-20897-2_5)
